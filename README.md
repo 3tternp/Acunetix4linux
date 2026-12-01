@@ -22,7 +22,7 @@ _./acunetix.sh_
 choose options 
 
 1.  New installation
-![image](https://github.com/user-attachments/assets/31f5e1f7-2095-4181-b3f6-bdea77904fd9)
+<img width="814" height="306" alt="image" src="https://github.com/user-attachments/assets/34e68c09-10f7-4ec9-b980-6fe3a19ebd47" />
 
 
 2. Change the default credential
