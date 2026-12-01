@@ -54,8 +54,8 @@ while true; do
     read count
 
     if [ "$count" -eq 1 ]; then
-        sudo docker pull secfa/docker-awvs
-        sudo docker run -it -d -p 13443:3443 --cap-add LINUX_IMMUTABLE secfa/docker-awvs
+        sudo docker pull mrvib3rxyz/awvs
+        sudo docker run -it -d -p 13443:3443 --cap-add LINUX_IMMUTABLE mrvib3rxyz/awvs
         read -p "Press enter to continue"
     elif [ "$count" -eq 2 ]; then
         read -p "Enter the Docker container name: " docker_names
